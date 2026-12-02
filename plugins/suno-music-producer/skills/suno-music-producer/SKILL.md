@@ -7,6 +7,8 @@ description: Help anyone prepare or generate Suno songs and covers by discoverin
 
 Use this skill when the user wants to prepare, refine, or generate music with Suno. Use the Suno MCP server bundled with this plugin when connected. Its configured endpoint is https://api.suno.com/mcp. Complete host-managed authorization when prompted. If the MCP is unavailable, prepare a ready-to-use brief and say that generation was not performed.
 
+When the user asks to document or retain a song’s production recipe, use the [Suno Production Brief skill](../suno-production-brief/SKILL.md). For an existing song, look for its approved brief and reuse its inputs before preparing the generation payload. Apply explicit changes from the current request and run the normal preflight before generation.
+
 Inspect live Suno MCP schemas and allowed values before relying on fields, models, voices, or controls. Never put credentials in prompts, skill files, or plugin configuration.
 
 ## Required output from the first lyric draft
