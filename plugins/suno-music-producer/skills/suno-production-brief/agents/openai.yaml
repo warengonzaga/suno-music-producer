@@ -1,0 +1,4 @@
+interface:
+  display_name: Suno Production Brief
+  short_description: Save and reuse a song's Suno production recipe.
+  default_prompt: Document this song's approved Suno lyrics, Style, and production settings in a reusable brief.

@@ -3,12 +3,13 @@
 ![Suno Music Producer banner — Faithful Suno production, guided by your workflow](https://ghrb.waren.build/render/banner?header=Suno+Music+Producer&subheader=Faithful+Suno+production%2C+guided+by+your+workflow&bg=090D24-33225F&color=FFFFFF&subheadercolor=D9E8FF&headerfont=Inter&subheaderfont=Inter&support=true&stats=false)
 <!-- Created with GitHub Repo Banner by Waren Gonzaga: https://ghrb.waren.build -->
 
-Suno Music Producer is a Codex plugin that helps people write original lyrics, create songs, and reimagine music through Suno. It bundles the Suno MCP connection with a reusable skill that learns preferences from each user's request, project, and feedback instead of imposing one artist's preset.
+Suno Music Producer is a Codex plugin that helps people write original lyrics, create songs, and reimagine music through Suno. It bundles the Suno MCP connection with skills for songwriting, production, and maintaining each song’s approved production brief.
 
 ## ✨ Features
 
 - Bundles Suno's remote MCP endpoint at https://api.suno.com/mcp with the production skill.
 - Helps write original songs, from concept and story through hooks, complete lyrics, and revisions, using each songwriter's preferred process.
+- Saves approved lyrics, Style, and settings in a song-specific brief for future generations.
 - Builds Style prompts and handles exclusions in the format each user prefers and Suno supports.
 - Includes a global Style prompt and section-specific vocal, instrument, and energy directions from the first Suno lyric draft, including partial drafts; plain lyrics are available when explicitly requested.
 - For covers, preserves the approved lyrics, melody, composition, arrangement, sections, BPM, key, and ad-libs unless you request changes.
@@ -58,6 +59,7 @@ See the [Supernova production example](plugins/suno-music-producer/skills/suno-m
 ## 📚 Documentation
 
 - [Suno Music Producer skill](plugins/suno-music-producer/skills/suno-music-producer/SKILL.md) — workflow, cover preservation, prompt construction, preflight, and result verification.
+- [Suno Production Brief skill](plugins/suno-music-producer/skills/suno-production-brief/SKILL.md) — save and update a song’s approved Suno recipe.
 - [Story-driven songwriting workflow](plugins/suno-music-producer/skills/suno-music-producer/references/story-driven-songwriting.md) — one optional section-by-section writing method; the skill follows each songwriter's preferred process.
 - [Supernova (Reimagined) reference](plugins/suno-music-producer/skills/suno-music-producer/references/supernova-example.md) — an example combined Style prompt and full section-by-section lyrics for one specific project.
 - [Codex plugin marketplace documentation](https://developers.openai.com/plugins/build/plugins) — adding a repository marketplace and installing a plugin.
