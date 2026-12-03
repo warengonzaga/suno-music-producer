@@ -1,6 +1,6 @@
 ---
 name: suno-production-brief
-description: Create or update a reusable song-specific Suno production brief when the user asks to document how a song is being built, save its production recipe, or maintain an existing brief.
+description: Create or update a reusable song-specific Suno production brief when the user asks to document a song, save its production recipe, maintain a brief, or generate a song using its production brief.
 ---
 
 # Suno Production Brief
@@ -25,3 +25,7 @@ When the user asks to document or retain the recipe, update the existing brief f
 Edit only the approved changes and any directly affected production directions. For a lyric edit, update the affected lines and any approved repetitions. For a Style edit, check section directions and exclusions for conflicts while preserving lyric wording. Compare the result with the previous brief and surface conflicts that would require changing another approved choice. Report what changed and where the brief was saved.
 
 For subsequent generations of the same song, use the approved brief as the input to the [Suno Music Producer workflow](../suno-music-producer/SKILL.md). Creating, updating, or retrieving a brief never authorizes a generation. Generation requires a user request and the producer preflight.
+
+## When generation is requested
+
+If the user asks to generate or regenerate a song using its production brief, prepare or update the brief first, then hand off the exact approved Title, Style, Excluded Styles, Lyrics, source, workspace, voice, model, and controls to the Suno Music Producer workflow. The producer uses that brief as its canonical generation input and completes its live preflight before calling Suno. Do not generate when the user only asks to create, inspect, or update a brief.
